@@ -174,6 +174,12 @@ Object.assign(I18N.fr, {
   'gal.a23.visit': 'Visite : 5 000 F',
   'gal.a23.fees': "Frais d'agence : 25 % (court séjour), 1 mois (long séjour)",
 
+  
+    // --- Appartement 24 : Cacavéli ---
+  'gal.a24.title': 'Appartement disponible à Cacavéli',
+  'gal.a24.loc': 'Cacavéli',
+  'gal.a24.desc': 'Appartement disponible à Cacavéli. Contactez-nous pour plus de détails.',
+  
   // --- Vidéos ---
   'gal.v.title': 'Nos vidéos',
 
@@ -510,6 +516,11 @@ Object.assign(I18N.en, {
   'gal.a23.visit': 'Viewing: 5,000 F',
   'gal.a23.fees': 'Agency fees: 25% (short stay), 1 month (long stay)',
 
+
+    // --- Apartment 24: Cacavéli ---
+  'gal.a24.title': 'Apartment available in Cacavéli',
+  'gal.a24.loc': 'Cacavéli',
+  'gal.a24.desc': 'Apartment available in Cacavéli. Contact us for more details.',
   // --- Videos ---
   'gal.v.title': 'Our videos',
 
