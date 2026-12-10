@@ -65,7 +65,7 @@ Object.assign(I18N.fr, {
   'gal.a3.title': 'Studio meublé à Avédji Léo 2000',
 
   // --- Appartement 4 : Studio, Adidogomé Madiba ---
-  'gal.a4.title': 'Studio meublé à Adidogomé Madiba',
+  'gal.a4.title': 'Deux chambres salon meublé à Adidogomé Madiba',
 
   // --- Appartement 5 : Djagblé ---
   'gal.a5.tag': 'Nouvelle construction',
@@ -406,9 +406,9 @@ Object.assign(I18N.en, {
   // --- Apartment 3: Studio, Avédji Léo 2000 ---
   'gal.a3.title': 'Furnished studio in Avédji Léo 2000',
 
-  // --- Apartment 4: Studio, Adidogomé Madiba ---
-  'gal.a4.title': 'Furnished studio in Adidogomé Madiba',
-
+  // --- Apartment 4: 2 bedrooms + living room, Adidogomé Madiba ---
+  'gal.a4.title': 'Furnished two bedrooms + living room in Adidogomé Madiba',
+  
   // --- Apartment 5: Djagblé ---
   'gal.a5.tag': 'New building',
   'gal.a5.title': 'New building in Djagblé',
