@@ -180,6 +180,18 @@ Object.assign(I18N.fr, {
   'gal.a24.loc': 'Cacavéli',
   'gal.a24.desc': 'Appartement disponible à Cacavéli. Contactez-nous pour plus de détails.',
   
+
+    // --- Appartement 25 : Agoè Cacavéli, bon standing ---
+  'gal.a25.tag': 'Bon standing',
+  'gal.a25.title': 'Appartement meublé bon standing, 2 chambres salon à Agoè Cacavéli',
+  'gal.a25.loc': 'Agoè Cacavéli, à 40 m du goudron',
+  'gal.a25.desc': 'Appartement meublé bon standing au rez-de-chaussée : 2 chambres salon, WC douche, cuisine et chauffe-eau. Garage disponible.',
+  'gal.a25.i1': 'Caution : 50 000 F, remboursable',
+  'gal.a25.i2': 'Visite : 5 000 F',
+  'gal.a25.i3': "Frais d'agence : 25 % (court séjour)",
+  'gal.a25.i4': "Frais d'agence : 1 mois (long séjour)",
+
+  
   // --- Vidéos ---
   'gal.v.title': 'Nos vidéos',
 
@@ -521,8 +533,22 @@ Object.assign(I18N.en, {
   'gal.a24.title': 'Apartment available in Cacavéli',
   'gal.a24.loc': 'Cacavéli',
   'gal.a24.desc': 'Apartment available in Cacavéli. Contact us for more details.',
+
+
+    // --- Apartment 25: Agoè Cacavéli, good standard ---
+  'gal.a25.tag': 'Good standard',
+  'gal.a25.title': 'Furnished good-standard apartment, 2 bedrooms + living room in Agoè Cacavéli',
+  'gal.a25.loc': 'Agoè Cacavéli, 40 m from the paved road',
+  'gal.a25.desc': 'Furnished good-standard ground-floor apartment: 2 bedrooms + living room, toilet and shower, kitchen and water heater. Garage available.',
+  'gal.a25.i1': 'Deposit: 50,000 F, refundable',
+  'gal.a25.i2': 'Viewing: 5,000 F',
+  'gal.a25.i3': 'Agency fees: 25% (short stay)',
+  'gal.a25.i4': 'Agency fees: 1 month (long stay)',
+
+
   // --- Videos ---
   'gal.v.title': 'Our videos',
+
 
   'gal.v3.title': 'Furnished upper-floor apartment, 1 bedroom + living room, all indoor',
   'gal.v3.f1': 'Terrace',
