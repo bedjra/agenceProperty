@@ -191,6 +191,17 @@ Object.assign(I18N.fr, {
   'gal.a25.i3': "Frais d'agence : 25 % (court séjour)",
   'gal.a25.i4': "Frais d'agence : 1 mois (long séjour)",
 
+
+    // --- Appartement 26 : Adidogomé Wognomé, luxueux ---
+  'gal.a26.tag': 'Luxueux',
+  'gal.a26.title': 'Luxueux appartement meublé, chambre salon à Adidogomé Wognomé',
+  'gal.a26.loc': 'Adidogomé Wognomé, à 200 m du goudron',
+  'gal.a26.desc': 'Luxueux appartement meublé : chambre salon, chauffe-eau dans la douche et télévision dans la chambre. Disponible directement.',
+  'gal.a26.i1': 'Caution : 50 000 F, remboursable',
+  'gal.a26.i2': 'Visite : 5 000 F',
+  'gal.a26.i3': "Frais d'agence : 25 % (court séjour)",
+  'gal.a26.i4': "Frais d'agence : 1 mois (long séjour)",
+
   
   // --- Vidéos ---
   'gal.v.title': 'Nos vidéos',
@@ -545,6 +556,16 @@ Object.assign(I18N.en, {
   'gal.a25.i3': 'Agency fees: 25% (short stay)',
   'gal.a25.i4': 'Agency fees: 1 month (long stay)',
 
+
+    // --- Apartment 26: Adidogomé Wognomé, luxury ---
+  'gal.a26.tag': 'Luxury',
+  'gal.a26.title': 'Luxury furnished apartment, 1 bedroom and living room in Adidogomé Wognomé',
+  'gal.a26.loc': 'Adidogomé Wognomé, 200 m from the paved road',
+  'gal.a26.desc': 'Luxury furnished apartment: bedroom and living room, water heater in the shower and TV in the bedroom. Available immediately.',
+  'gal.a26.i1': 'Deposit: 50,000 F, refundable',
+  'gal.a26.i2': 'Viewing: 5,000 F',
+  'gal.a26.i3': 'Agency fee: 25% (short stay)',
+  'gal.a26.i4': 'Agency fee: 1 month (long stay)',
 
   // --- Videos ---
   'gal.v.title': 'Our videos',
