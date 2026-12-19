@@ -567,6 +567,16 @@ Object.assign(I18N.en, {
   'gal.a26.i3': 'Agency fee: 25% (short stay)',
   'gal.a26.i4': 'Agency fee: 1 month (long stay)',
 
+  // --- Apartment 27: Adidogomé Mokpokpo, villa with jacuzzi --- (EN)
+  'gal.a27.tag': 'Villa',
+  'gal.a27.title': 'Spacious furnished villa with jacuzzi, 3 bedrooms in Adidogomé',
+  'gal.a27.loc': 'Adidogomé, next to Cité Mokpokpo, one minute from the paved road',
+  'gal.a27.desc': 'Spacious furnished villa with jacuzzi: three bedrooms, a large living room with a mini bar, a big garden area and a superb terrace.',
+  'gal.a27.i1': 'Deposit: 100,000 F, refundable',
+  'gal.a27.i2': 'Viewing: 5,000 F',
+  'gal.a27.i3': 'Agency fee: 25% (short stay)',
+  'gal.a27.i4': 'Agency fee: 1 month (long stay)',
+  
   // --- Videos ---
   'gal.v.title': 'Our videos',
 
