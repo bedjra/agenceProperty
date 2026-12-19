@@ -212,7 +212,17 @@ Object.assign(I18N.fr, {
   'gal.a27.i2': 'Visite : 5 000 F',
   'gal.a27.i3': 'Frais d\'agence : 25 % (court séjour)',
   'gal.a27.i4': 'Frais d\'agence : 1 mois (long séjour)',
-  
+
+
+  // --- Appartement 28 : Togo 2000, appartement meublé chic --- (FR)
+  'gal.a28.tag': 'Chic',
+  'gal.a28.title': 'Appartement meublé chic, chambre salon à l\'étage d\'une villa à Togo 2000',
+  'gal.a28.loc': 'Togo 2000, derrière la foire, non loin de l\'aéroport',
+  'gal.a28.desc': 'Nouvel appartement fraîchement meublé, bien chic : chambre salon à l\'étage d\'une villa, salle d\'eau interne et cuisine équipée. Générateur de secours disponible, électricité Cashpower et service d\'entretien.',
+  'gal.a28.i1': 'Caution : 30 000 F, récupérable',
+  'gal.a28.i2': 'Frais d\'agence : 25 %',
+
+
   // --- Vidéos ---
   'gal.v.title': 'Nos vidéos',
 
@@ -587,7 +597,15 @@ Object.assign(I18N.en, {
   'gal.a27.i3': 'Agency fee: 25% (short stay)',
   'gal.a27.i4': 'Agency fee: 1 month (long stay)',
 
+// --- Apartment 28: Togo 2000, chic furnished apartment --- (EN)
+  'gal.a28.tag': 'Chic',
+  'gal.a28.title': 'Chic furnished apartment, 1 bedroom and living room upstairs in a villa in Togo 2000',
+  'gal.a28.loc': 'Togo 2000, behind the fair grounds, close to the airport',
+  'gal.a28.desc': 'Brand-new, freshly furnished and stylish apartment: bedroom and living room on the upper floor of a villa, private bathroom and fully equipped kitchen. Backup generator available, prepaid (Cashpower) electricity and cleaning service.',
+  'gal.a28.i1': 'Deposit: 30,000 F, refundable',
+  'gal.a28.i2': 'Agency fee: 25%',
 
+  
   // --- Videos ---
   'gal.v.title': 'Our videos',
 
