@@ -203,6 +203,16 @@ Object.assign(I18N.fr, {
   'gal.a26.i4': "Frais d'agence : 1 mois (long séjour)",
 
   
+  // --- Appartement 27 : Adidogomé Mokpokpo, villa avec jacuzzi --- (FR)
+  'gal.a27.tag': 'Villa',
+  'gal.a27.title': 'Spacieuse villa meublée avec jacuzzi, 3 chambres à Adidogomé',
+  'gal.a27.loc': 'Adidogomé, à côté de la cité Mokpokpo, à une minute du goudron',
+  'gal.a27.desc': 'Spacieuse villa meublée avec jacuzzi : trois chambres, un grand salon muni d\'un mini bar, un grand espace jardin et une superbe terrasse.',
+  'gal.a27.i1': 'Caution : 100 000 F, remboursable',
+  'gal.a27.i2': 'Visite : 5 000 F',
+  'gal.a27.i3': 'Frais d\'agence : 25 % (court séjour)',
+  'gal.a27.i4': 'Frais d\'agence : 1 mois (long séjour)',
+  
   // --- Vidéos ---
   'gal.v.title': 'Nos vidéos',
 
@@ -576,7 +586,8 @@ Object.assign(I18N.en, {
   'gal.a27.i2': 'Viewing: 5,000 F',
   'gal.a27.i3': 'Agency fee: 25% (short stay)',
   'gal.a27.i4': 'Agency fee: 1 month (long stay)',
-  
+
+
   // --- Videos ---
   'gal.v.title': 'Our videos',
 
